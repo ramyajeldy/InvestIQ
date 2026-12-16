@@ -2,14 +2,15 @@
   "assets": {
     "SPY": {
       "symbol": "SPY",
-      "price": 688.57,
-      "change_percent": "-1.2704",
-      "volume": 75841505,
-      "latest_trading_day": "2026-12-15",
-      "change_7d": -5.43,
-      "change_30d": -8.45,
-      "change_ytd": -6.84,
+      "price": 696.15,
+      "change_percent": "1.1008",
+      "volume": 64313721,
+      "latest_trading_day": "2026-12-16",
+      "change_7d": -3.47,
+      "change_30d": -7.72,
+      "change_ytd": -6.03,
       "history": {
+        "2026-12-16": 696.15,
         "2026-12-15": 688.57,
         "2026-12-14": 697.43,
         "2026-12-11": 705.29,
@@ -43,11 +44,10 @@
         "2026-11-02": 752.1,
         "2026-10-30": 755.72,
         "2026-10-29": 769.36,
-        "2026-10-28": 772.31,
-        "2026-10-27": 769.66
+        "2026-10-28": 772.31
       },
       "asset_type": "stock",
-      "transformed_at": "2026-12-16T06:56:01.775148+00:00"
+      "transformed_at": "2026-12-16T22:05:25.876045+00:00"
     },
     "QQQ": {
       "symbol": "QQQ",
@@ -55,10 +55,11 @@
       "change_percent": "-0.8341",
       "volume": 42917022,
       "latest_trading_day": "2026-12-15",
-      "change_7d": -4.26,
-      "change_30d": -8.01,
-      "change_ytd": -8.15,
+      "change_7d": -0.81,
+      "change_30d": -6.76,
+      "change_ytd": -5.41,
       "history": {
+        "2026-12-16": 638.94,
         "2026-12-15": 626.53,
         "2026-12-14": 631.8,
         "2026-12-11": 640.57,
@@ -92,22 +93,22 @@
         "2026-11-02": 681.09,
         "2026-10-30": 690.49,
         "2026-10-29": 715.34,
-        "2026-10-28": 725.61,
-        "2026-10-27": 721.25
+        "2026-10-28": 725.61
       },
       "asset_type": "stock",
-      "transformed_at": "2026-12-16T06:56:01.775163+00:00"
+      "transformed_at": "2026-12-16T22:05:25.876065+00:00"
     },
     "AAPL": {
       "symbol": "AAPL",
-      "price": 327.68,
-      "change_percent": "-1.5000",
-      "volume": 39990611,
-      "latest_trading_day": "2026-12-15",
-      "change_7d": -5.26,
-      "change_30d": -3.14,
-      "change_ytd": -2.74,
+      "price": 326.57,
+      "change_percent": "-0.3387",
+      "volume": 54130513,
+      "latest_trading_day": "2026-12-16",
+      "change_7d": -6.55,
+      "change_30d": -1.61,
+      "change_ytd": -3.97,
       "history": {
+        "2026-12-16": 326.57,
         "2026-12-15": 327.68,
         "2026-12-14": 332.67,
         "2026-12-11": 338.65,
@@ -141,30 +142,29 @@
         "2026-11-02": 338.32,
         "2026-10-30": 344.63,
         "2026-10-29": 348.91,
-        "2026-10-28": 343.83,
-        "2026-10-27": 347.1
+        "2026-10-28": 343.83
       },
       "asset_type": "stock",
-      "transformed_at": "2026-12-16T06:56:01.775169+00:00"
+      "transformed_at": "2026-12-16T22:05:25.876077+00:00"
     },
     "Gold": {
       "symbol": "GC=F",
       "name": "Gold",
-      "price": 3701.4,
+      "price": 3677.4,
       "currency": "USD",
       "asset_type": "metal",
       "note": "Futures price - may differ from spot price",
-      "transformed_at": "2026-12-16T06:56:01.775178+00:00"
+      "transformed_at": "2026-12-16T22:05:25.876089+00:00"
     },
     "Silver": {
       "symbol": "SI=F",
       "name": "Silver",
-      "price": 42.55,
+      "price": 42.56,
       "currency": "USD",
       "asset_type": "metal",
       "note": "Futures price - may differ from spot price",
-      "transformed_at": "2026-12-16T06:56:01.775183+00:00"
+      "transformed_at": "2026-12-16T22:05:25.876097+00:00"
     }
   },
-  "updated_at": "2026-12-16T06:56:01.786199+00:00"
+  "updated_at": "2026-12-16T22:05:25.894569+00:00"
 }
