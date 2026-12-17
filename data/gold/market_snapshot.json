@@ -4,7 +4,7 @@
       "symbol": "SPY",
       "price": 696.15,
       "change_percent": "1.1008",
-      "volume": 64313721,
+      "volume": 64870235,
       "latest_trading_day": "2026-12-16",
       "change_7d": -3.47,
       "change_30d": -7.72,
@@ -47,14 +47,14 @@
         "2026-10-28": 772.31
       },
       "asset_type": "stock",
-      "transformed_at": "2026-12-16T22:05:25.876045+00:00"
+      "transformed_at": "2026-12-17T18:52:12.857640+00:00"
     },
     "QQQ": {
       "symbol": "QQQ",
-      "price": 626.53,
-      "change_percent": "-0.8341",
-      "volume": 42917022,
-      "latest_trading_day": "2026-12-15",
+      "price": 638.94,
+      "change_percent": "1.9808",
+      "volume": 49667290,
+      "latest_trading_day": "2026-12-16",
       "change_7d": -0.81,
       "change_30d": -6.76,
       "change_ytd": -5.41,
@@ -96,13 +96,13 @@
         "2026-10-28": 725.61
       },
       "asset_type": "stock",
-      "transformed_at": "2026-12-16T22:05:25.876065+00:00"
+      "transformed_at": "2026-12-17T18:52:12.857659+00:00"
     },
     "AAPL": {
       "symbol": "AAPL",
       "price": 326.57,
       "change_percent": "-0.3387",
-      "volume": 54130513,
+      "volume": 55218733,
       "latest_trading_day": "2026-12-16",
       "change_7d": -6.55,
       "change_30d": -1.61,
@@ -145,26 +145,26 @@
         "2026-10-28": 343.83
       },
       "asset_type": "stock",
-      "transformed_at": "2026-12-16T22:05:25.876077+00:00"
+      "transformed_at": "2026-12-17T18:52:12.857666+00:00"
     },
     "Gold": {
       "symbol": "GC=F",
       "name": "Gold",
-      "price": 3677.4,
+      "price": 3723.1,
       "currency": "USD",
       "asset_type": "metal",
       "note": "Futures price - may differ from spot price",
-      "transformed_at": "2026-12-16T22:05:25.876089+00:00"
+      "transformed_at": "2026-12-17T18:52:12.857675+00:00"
     },
     "Silver": {
       "symbol": "SI=F",
       "name": "Silver",
-      "price": 42.56,
+      "price": 43.6,
       "currency": "USD",
       "asset_type": "metal",
       "note": "Futures price - may differ from spot price",
-      "transformed_at": "2026-12-16T22:05:25.876097+00:00"
+      "transformed_at": "2026-12-17T18:52:12.857682+00:00"
     }
   },
-  "updated_at": "2026-12-16T22:05:25.894569+00:00"
+  "updated_at": "2026-12-17T18:52:12.868498+00:00"
 }
