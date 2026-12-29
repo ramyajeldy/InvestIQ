@@ -4,7 +4,7 @@
       "symbol": "SPY",
       "price": 738.58,
       "change_percent": "-0.2229",
-      "volume": 37290383,
+      "volume": 38207522,
       "latest_trading_day": "2026-12-28",
       "change_7d": 6.09,
       "change_30d": -2.45,
@@ -47,13 +47,13 @@
         "2026-11-06": 735.29
       },
       "asset_type": "stock",
-      "transformed_at": "2026-12-28T23:41:55.467601+00:00"
+      "transformed_at": "2026-12-29T21:05:55.142813+00:00"
     },
     "QQQ": {
       "symbol": "QQQ",
       "price": 678.67,
       "change_percent": "-0.3187",
-      "volume": 27143016,
+      "volume": 28278660,
       "latest_trading_day": "2026-12-28",
       "change_7d": 6.22,
       "change_30d": -1.38,
@@ -96,13 +96,13 @@
         "2026-11-06": 656.1
       },
       "asset_type": "stock",
-      "transformed_at": "2026-12-28T23:41:55.467619+00:00"
+      "transformed_at": "2026-12-29T21:05:55.142833+00:00"
     },
     "AAPL": {
       "symbol": "AAPL",
       "price": 343.76,
       "change_percent": "-0.5526",
-      "volume": 22137557,
+      "volume": 22997829,
       "latest_trading_day": "2026-12-28",
       "change_7d": 5.26,
       "change_30d": -3.13,
@@ -145,26 +145,26 @@
         "2026-11-06": 342.37
       },
       "asset_type": "stock",
-      "transformed_at": "2026-12-28T23:41:55.467625+00:00"
+      "transformed_at": "2026-12-29T21:05:55.142842+00:00"
     },
     "Gold": {
       "symbol": "GC=F",
       "name": "Gold",
-      "price": 3614.9,
+      "price": 3555.4,
       "currency": "USD",
       "asset_type": "metal",
       "note": "Futures price - may differ from spot price",
-      "transformed_at": "2026-12-28T23:41:55.467632+00:00"
+      "transformed_at": "2026-12-29T21:05:55.142852+00:00"
     },
     "Silver": {
       "symbol": "SI=F",
       "name": "Silver",
-      "price": 42.21,
+      "price": 41.355,
       "currency": "USD",
       "asset_type": "metal",
       "note": "Futures price - may differ from spot price",
-      "transformed_at": "2026-12-28T23:41:55.467636+00:00"
+      "transformed_at": "2026-12-29T21:05:55.142858+00:00"
     }
   },
-  "updated_at": "2026-12-28T23:41:55.480633+00:00"
+  "updated_at": "2026-12-29T21:05:55.162107+00:00"
 }
